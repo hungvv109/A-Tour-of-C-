@@ -36,3 +36,10 @@ int main()
 
 - **Function overloading**: Nếu có hai function cùng tên nhưng khác kiểu argument, compiler sẽ chọn function phù hợp nhất cho mỗi lần gọi.
 - Nhưng nếu compiler không biết nên chọn phiên bản nào, lời gọi sẽ bị xem là ambiguous và gây lỗi.
+
+## 1.4 Types, Variables, and Arithmetic
+
+![](img\1.jpg)
+![alt text](img/image1.png)
+![alt text](img/image2.png)
+![alt text](img/image3.png)
